@@ -8,7 +8,12 @@ console.log(textBox, outputBox, statusBox);
 
 let score = 0;
 
-const checkAnswer = () => {
+const checkAnswer = () => { Retrieve inputted value const currentAnswer = textBox.value; console.log("Checking", currentAnswer);
+if (currentAnswer === "Manhattan") { outputBox.innerHTML += "<h3>Manhattan</h3><p>Commuter Central! Only 22% of its residents own a car!</p>"; score += 1; }
+score += 1; } else if (currentAnswer === "Brooklyn" ) { // }
+if (currentAnswer === "Manhattan") { outputBox.innerHTML += "<h3>Manhattan</h3><p>Commuter Central! Only 22% of its residents own a car!</p>"; score += 1; } else if (currentAnswer === "Brooklyn" ) { // } else { // invalid input }
+
+
   // Retrieve inputted value
 
   // Match against boroughs; Add text to output and increment score
@@ -23,8 +28,8 @@ textBox.addEventListener("change", checkAnswer);
 
 
 
-// Manhattan - `<h3>Manhattan</h3><p>Commuter Central! Only 22% of its residents own a car!</p>`
-// Brooklyn - `<h3>Brooklyn</h3><p>The most populous Borough, with nearly 3 million residents!</p>`
-// Bronx - `<h3>The Bronx</h3><p>Home of the Yankees and the birthplace of salsa dancing.</p>`
-// Queens - `<h3>Queens</h3><p>The largest Borough, at 109 square miles.</p>`
-// Staten Island - `<h3>Staten Island</h3><p>The roomiest Borough, with the fewest people per square mile.</p>`
+Manhattan - `<h3>Manhattan</h3><p>Commuter Central! Only 22% of its residents own a car!</p>`
+Brooklyn - `<h3>Brooklyn</h3><p>The most populous Borough, with nearly 3 million residents!</p>`
+Bronx - `<h3>The Bronx</h3><p>Home of the Yankees and the birthplace of salsa dancing.</p>`
+Queens - `<h3>Queens</h3><p>The largest Borough, at 109 square miles.</p>`
+Staten Island - `<h3>Staten Island</h3><p>The roomiest Borough, with the fewest people per square mile.</p>`
